@@ -7,7 +7,8 @@ from telegram import Update
 from telegram.ext import ApplicationBuilder, CommandHandler, ContextTypes
 
 # 1. Environment variables (with your keys as fallbacks)
-TELEGRAM_TOKEN = os.environ.get("TELEGRAM_TOKEN", "9277090366:AAE_UFx9VDVwqnK0CW4iSTDMjQNSvG_syfk")
+TELEGRAM_TOKEN = os.environ.get("TELEGRAM_TOKEN", "9277090366:AAGUZnzI4tgK3Ai3M_zMavfqY1aqDMziVtc").strip()
+
 API_FOOTBALL_KEY = os.environ.get("API_FOOTBALL_KEY", "012de9365e6503c64b696e47cecee89c")
 YOUR_CHAT_ID = int(os.environ.get("YOUR_CHAT_ID", "8619268480"))
 
